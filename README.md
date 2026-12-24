@@ -1,3 +1,23 @@
+# AG-Data-Studio
+
+**Created and developed by Ankan Ghosh**
+
+© 2026 Ankan Ghosh. All rights reserved.
+
+This repository is published for portfolio review, educational
+evaluation, and technical demonstration.
+
+Viewing this project does not grant permission to:
+- Claim this project or its implementation as your own.
+- Reproduce or redistribute its source code without permission.
+- Use substantial portions of the implementation in another
+  project without authorization.
+
+Original authorship and development history are documented
+through this repository's Git commit history.
+
+For permissions, contact the author.
+
 # AG Data Studio: Excel Dashboards for E-Commerce and Warehouse Analysis
 
 **AG Data Studio** builds clear, professional data reports. This repository has two interactive Microsoft Excel dashboards. They show that Excel can deliver executive-ready business reporting without extra BI tools.
