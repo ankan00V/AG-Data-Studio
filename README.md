@@ -22,7 +22,7 @@ For permissions, contact the author.
 
 **AG Data Studio** builds clear, professional data reports. This repository has two interactive Microsoft Excel dashboards. They show that Excel can deliver executive-ready business reporting without extra BI tools.
 
-![E-Commerce Sales Dashboard](https://github.com/user-attachments/assets/b5fa8bad-f4ad-4488-9483-cc4ef262faef)
+![E-Commerce Sales Dashboard](https://github.com/user-attachments/assets/8ea77a49-d3e6-4e04-b492-184f4798bd56)
 
 ![Warehouse Analysis Dashboard](https://github.com/user-attachments/assets/f554fd36-3c2a-4d6a-8160-e75ba2b7b386)
 
